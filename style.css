@@ -479,6 +479,11 @@ button {
 }
 
 @media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+  }
   .hero-title {
     font-size: 2.5rem;
   }
@@ -487,8 +492,11 @@ button {
   }
   .status-pill {
     position: static;
-    margin-top: 40px;
+    margin-top: 30px;
+    margin-left: 24px;
+    margin-right: 24px;
     width: fit-content;
+    max-width: calc(100% - 48px);
   }
 }
 
