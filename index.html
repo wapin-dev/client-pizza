@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Optimization -->
+  <title>Lorraine Pizza | Pizzeria Artisanale au Feu de Bois à Metz / Ban-Saint-Martin</title>
+  <meta name="description" content="Depuis 1994, Lorraine Pizza vous régale au Ban-Saint-Martin avec ses pizzas artisanales cuites au feu de bois. Grand parking gratuit de 75 places. Commandes au 03 87 618 618.">
+  <meta name="keywords" content="Lorraine Pizza, pizzeria Ban-Saint-Martin, pizza Metz, feu de bois, pizza à emporter, livraison Uber Eats Deliveroo">
+  <meta name="author" content="Lorraine Pizza">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Lorraine Pizza | Pizzeria Artisanale au Feu de Bois">
+  <meta property="og:description" content="Depuis 1994, savourez nos véritables pizzas cuites au feu de bois. Parking facile et retrait rapide au Ban-Saint-Martin.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.lorrainepizza.com">
+  <meta property="og:image" content="pizza_hero_bg.png">
+  
+  <!-- Favicon / Branding -->
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== -->
+  <header class="header">
+    <div class="container">
+      <a href="#" class="logo-link" id="nav-logo">
+        <img class="logo-img" src="logo.png" alt="Lorraine Pizza Logo">
+        <span class="brand-name">Lorraine<span>Pizza</span></span>
+      </a>
+      
+      <nav aria-label="Menu principal">
+        <ul class="nav-menu">
+          <li><a href="#special" class="nav-link">La Spéciale</a></li>
+          <li><a href="#menu" class="nav-link">Le Menu</a></li>
+          <li><a href="#histoire" class="nav-link">Notre Histoire</a></li>
+          <li><a href="#temoignages" class="nav-link">Avis</a></li>
+          <li><a href="#contact" class="nav-link">Nous Trouver</a></li>
+        </ul>
+      </nav>
+      
+      <div class="header-actions">
+        <button class="cart-toggle-btn btn-open-cart" id="btn-header-cart" aria-label="Voir le panier">
+          <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+          Panier
+          <span class="cart-count-badge" style="display: none;">0</span>
+        </button>
+        <a href="tel:+33387618618" class="header-cta" id="btn-header-call">03 87 618 618</a>
+      </div>
+      
+      <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Ouvrir le menu mobile">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-tagline">
+          <span class="dot"></span>
+          Artisanal & Cuisson au Feu de Bois
+        </div>
+        <h1 class="hero-title">L'art de la Pizza <span>au Feu de Bois</span></h1>
+        <p class="hero-description">Depuis 1994 au Ban-Saint-Martin, nous perpétuons le savoir-faire de la véritable pizza romaine façonnée à la main et cuite dans notre four à bois traditionnel.</p>
+        
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary" id="hero-btn-menu">Découvrir la Carte</a>
+          <a href="tel:+33387618618" class="btn btn-secondary" id="hero-btn-call">
+            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" style="margin-right: 4px;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            Commander : 03 87 618 618
+          </a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Real-time Opening Badge -->
+    <div class="status-pill" id="status-pill">
+      <span class="status-dot" id="status-dot"></span>
+      <span class="status-text" id="status-text">Vérification des horaires...</span>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       INFO / RIBBON
+       ========================================================================== -->
+  <section class="ribbon" aria-label="Informations clés">
+    <div class="container">
+      <div class="ribbon-grid">
+        <div class="ribbon-item">
+          <div class="ribbon-icon">🥖</div>
+          <div class="ribbon-text">
+            <h4>Pâte fraîche maison</h4>
+            <p>Pétrie chaque jour, avec amour, selon notre recette secrète.</p>
+          </div>
+        </div>
+        <div class="ribbon-item">
+          <div class="ribbon-icon">🔥</div>
+          <div class="ribbon-text">
+            <h4>Véritable Feu de Bois</h4>
+            <p>Cuisson traditionnelle à haute température pour une pâte croustillante.</p>
+          </div>
+        </div>
+        <div class="ribbon-item">
+          <div class="ribbon-icon">🚗</div>
+          <div class="ribbon-text">
+            <h4>Parking Privé (+75 places)</h4>
+            <p>Accès ultra-rapide et attente sans stress pour vos retraits.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SPECIAL OF THE MONTH
+       ========================================================================== -->
+  <section class="special-section section-padding" id="special">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">À ne pas manquer</span>
+        <h2 class="section-title">La Pizza Vedette</h2>
+        <div class="section-divider"></div>
+      </div>
+      
+      <div class="special-card">
+        <div class="special-img" aria-label="Image de la pizza Diavola">
+          <span class="special-badge">Recette Spéciale</span>
+        </div>
+        <div class="special-info">
+          <span class="special-tag">La pizza du moment</span>
+          <h3 class="special-title">🔥🥩 La Diavola</h3>
+          <p class="special-ingredients">Base tomate, crème maison de paprika piquant AOP, tranches généreuses de chorizo, poivrons marinés, oignons roses de Bretagne caramélisés, roquette fraîche et mozzarella fondante.</p>
+          
+          <div class="special-price-row">
+            <span class="special-price">12.90 €</span>
+            <button class="btn btn-primary" id="btn-add-special">
+              <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       INTERACTIVE MENU SECTION
+       ========================================================================== -->
+  <section class="menu-section section-padding" id="menu">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Faites votre choix</span>
+        <h2 class="section-title">Notre Carte Artisanale</h2>
+        <div class="section-divider"></div>
+      </div>
+      
+      <div class="menu-controls">
+        <!-- Search -->
+        <div class="menu-search-wrapper">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="menu-search" class="menu-search-input" placeholder="Rechercher une pizza ou un ingrédient (ex: chorizo)..." aria-label="Rechercher dans le menu">
+        </div>
+        
+        <!-- Tabs -->
+        <div class="category-tabs">
+          <button class="tab-btn active" data-category="all">Toutes nos Pizzas</button>
+          <button class="tab-btn" data-category="tomato">Bases Tomate 🍅</button>
+          <button class="tab-btn" data-category="cream">Bases Crème 🥛</button>
+          <button class="tab-btn" data-category="drinks">Boissons & Vins 🥤</button>
+        </div>
+      </div>
+      
+      <!-- Pizzas Grid -->
+      <div class="menu-grid" id="menu-grid">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+      
+      <!-- Empty State -->
+      <div class="menu-empty" id="menu-empty">
+        <div class="menu-empty-icon">🍕😕</div>
+        <h3>Aucun produit trouvé</h3>
+        <p>Essayez de modifier votre recherche ou de sélectionner une autre catégorie.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       HISTORY SECTION
+       ========================================================================== -->
+  <section class="history-section section-padding" id="histoire">
+    <div class="container">
+      <div class="history-grid">
+        <div class="history-content">
+          <span class="section-subtitle" style="color: var(--color-gold);">Notre héritage</span>
+          <h2>Tradition Familiale <span>depuis 1994</span></h2>
+          <div class="history-text">
+            <p>L'équipe de <strong>Lorraine Pizza</strong> vous accueille sur le même emplacement depuis plus de 30 ans au Ban-Saint-Martin. Notre histoire est avant tout celle d'un savoir-faire familial transmis avec passion, associant l'amour des produits de qualité au respect de la tradition.</p>
+            <p>Notre secret ? Une pâte fine pétrie chaque jour, des ingrédients frais sélectionnés pour leurs saveurs, et une cuisson au feu de bois dans notre four en pierre réfractaire. C'est ce mariage parfait qui donne à nos pizzas leur croustillant unique et leur goût inimitable.</p>
+          </div>
+          <div class="history-stats">
+            <div class="stat-item">
+              <span class="stat-number">1994</span>
+              <span class="stat-label">Fondation</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">30+</span>
+              <span class="stat-label">Ans d'expérience</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Artisanale</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="history-images">
+          <div class="history-img-card img-large">
+            <img src="https://www.lorrainepizza.com/wp-content/uploads/2025/08/IMG_0471.jpeg" alt="Préparation de la pâte à pizza" loading="lazy">
+          </div>
+          <div class="history-img-card img-small">
+            <img src="https://www.lorrainepizza.com/wp-content/uploads/2025/07/parking.jpg" alt="Parking gratuit client de 75 places" loading="lazy">
+          </div>
+          <div class="history-img-card img-small">
+            <img src="https://www.lorrainepizza.com/wp-content/uploads/2026/05/IMG_0684.jpeg" alt="Four à bois traditionnel chaud" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       TESTIMONIALS SECTION
+       ========================================================================== -->
+  <section class="testimonials-section section-padding" id="temoignages">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Ce que l'on dit de nous</span>
+        <h2 class="section-title">L'avis de nos clients</h2>
+        <div class="section-divider"></div>
+      </div>
+      
+      <div class="testimonials-slider">
+        <div class="testimonial-container" id="testimonial-container">
+          <!-- Slide 1 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-quote-icon">“</div>
+            <p class="testimonial-text">Serviable, accueillant, toujours le sourire, c'est un plaisir d'aller commander chez eux, et d'autant plus que les pizzas sont excellentes et bien garnies.</p>
+            <div class="testimonial-author">Sophie D.</div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-quote-icon">“</div>
+            <p class="testimonial-text">Très satisfaite des pizzas que j'emporte. La pâte est fine, parfaitement bien cuite au feu de bois et les ingrédients sont frais. Je recommande chaudement !</p>
+            <div class="testimonial-author">Jean-Marc L.</div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-quote-icon">“</div>
+            <p class="testimonial-text">Jamais déçue des pizzas commandées que cela soit pour nous ou pour nos invités. Le personnel est aimable et les produits délicieux. Une adresse incontournable.</p>
+            <div class="testimonial-author">Nathalie B.</div>
+          </div>
+        </div>
+        
+        <!-- Controls -->
+        <div class="slider-controls">
+          <button class="slider-dot active" aria-label="Avis 1"></button>
+          <button class="slider-dot" aria-label="Avis 2"></button>
+          <button class="slider-dot" aria-label="Avis 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CONTACT & MAP
+       ========================================================================== -->
+  <section class="contact-section section-padding" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info-block">
+          <h3><span>Nous Trouver</span> & Commander</h3>
+          
+          <ul class="contact-list">
+            <li class="contact-item">
+              <span class="contact-icon">📍</span>
+              <div class="contact-details">
+                <h5>Adresse</h5>
+                <p>Centre socio-culturel, 3 Avenue Henri II<br>57050 Le Ban-Saint-Martin</p>
+              </div>
+            </li>
+            <li class="contact-item">
+              <span class="contact-icon">📞</span>
+              <div class="contact-details">
+                <h5>Téléphone (Commandes)</h5>
+                <p>
+                  <a href="tel:+33387618618">03 87 618 618</a><br>
+                  <a href="tel:+33665453925">06 65 45 39 25</a>
+                </p>
+              </div>
+            </li>
+          </ul>
+          
+          <h4>Horaires d'ouverture</h4>
+          <div class="hours-grid" style="margin-top: 16px;">
+            <div class="hours-row">
+              <span class="hours-day">Lundi</span>
+              <span class="hours-time">Fermé</span>
+            </div>
+            <div class="hours-row">
+              <span class="hours-day">Mardi</span>
+              <span class="hours-time">11h30 – 13h30 & 18h00 – 21h30</span>
+            </div>
+            <div class="hours-row">
+              <span class="hours-day">Mercredi</span>
+              <span class="hours-time">11h30 – 13h30 & 18h00 – 21h30</span>
+            </div>
+            <div class="hours-row">
+              <span class="hours-day">Jeudi</span>
+              <span class="hours-time">11h30 – 13h30 & 18h00 – 21h30</span>
+            </div>
+            <div class="hours-row">
+              <span class="hours-day">Vendredi</span>
+              <span class="hours-time">11h30 – 13h30 & 18h00 – 21h30</span>
+            </div>
+            <div class="hours-row">
+              <span class="hours-day">Samedi</span>
+              <span class="hours-time">18h00 – 21h30</span>
+            </div>
+            <div class="hours-row">
+              <span class="hours-day">Dimanche</span>
+              <span class="hours-time">18h00 – 21h30</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="map-placeholder-wrapper">
+          <!-- Google Maps Embed for Le Ban-Saint-Martin, France -->
+          <iframe 
+            class="map-placeholder-iframe"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2611.1969244096054!2d6.147285176880946!3d49.12093557931557!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4794dc0f3683a4eb%3A0xc6cbfa7d0e5744cb!2sLorraine%20Pizza!5e0!3m2!1sfr!2sfr!4v1717789498231!5m2!1sfr!2sfr" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo">Lorraine<span>Pizza</span></div>
+          <p class="footer-description">Le savoir-faire de la véritable pizza cuite au feu de bois dans un cadre familial au Ban-Saint-Martin depuis 1994.</p>
+          <div class="contact-details">
+            <p>📞 03 87 618 618</p>
+            <p>📍 3 Avenue Henri II, Le Ban-Saint-Martin</p>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#special">La Spéciale</a></li>
+            <li><a href="#menu">Notre Carte</a></li>
+            <li><a href="#histoire">Notre Histoire</a></li>
+            <li><a href="#contact">Nous Trouver</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Nos Bases</h4>
+          <ul class="footer-links">
+            <li><a href="#menu">Pizzas Base Tomate 🍅</a></li>
+            <li><a href="#menu">Pizzas Base Crème 🥛</a></li>
+            <li><a href="#menu">Boissons & Vins 🥤</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Partenaires Livraison</h4>
+          <p class="footer-description" style="margin-bottom: 12px;">Vous préférez vous faire livrer à domicile ? Retrouvez-nous sur :</p>
+          <div class="delivery-partners-logos">
+            <a href="https://www.ubereats.com" target="_blank" rel="noopener noreferrer">
+              <img class="partner-logo" src="https://www.lorrainepizza.com/wp-content/uploads/2024/03/uberlogo.png" alt="Logo Uber Eats">
+            </a>
+            <a href="https://www.deliveroo.fr" target="_blank" rel="noopener noreferrer">
+              <img class="partner-logo" src="https://www.lorrainepizza.com/wp-content/uploads/2024/06/new-logo-deliveroo.gif" alt="Logo Deliveroo">
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Lorraine Pizza. Tous droits réservés. Refonte visuelle artisanale proposée.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       SHOPPING CART DRAWER
+       ========================================================================== -->
+  <div class="cart-drawer-backdrop" id="cart-drawer-backdrop" aria-hidden="true"></div>
+  <div class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+    <div class="cart-header">
+      <h3 class="cart-title" id="cart-title">
+        🛒 Votre Commande
+        <span class="count">0</span>
+      </h3>
+      <button class="cart-close-btn" id="cart-close-btn" aria-label="Fermer le panier">&times;</button>
+    </div>
+    
+    <div class="cart-items-list" id="cart-items-list">
+      <!-- Added dynamically by app.js -->
+    </div>
+    
+    <div class="cart-footer">
+      <div class="cart-totals">
+        <span>Sous-total :</span>
+        <span class="cart-total-price" id="cart-total-price">0.00 €</span>
+      </div>
+      
+      <div class="cart-actions">
+        <!-- Direct call CTA -->
+        <a href="tel:+33387618618" class="btn btn-primary" id="cart-btn-call">
+          📞 Appeler pour commander
+        </a>
+        
+        <!-- Delivery platforms shortcuts -->
+        <a href="https://www.ubereats.com" target="_blank" rel="noopener noreferrer" class="btn cart-uber-btn">
+          Commander via Uber Eats
+        </a>
+        <a href="https://www.deliveroo.fr" target="_blank" rel="noopener noreferrer" class="btn cart-deliveroo-btn">
+          Commander via Deliveroo
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       FLOATING CART TRIGGER FOR MOBILE
+       ========================================================================== -->
+  <button class="floating-cart-trigger btn-open-cart" id="floating-cart-trigger" aria-label="Voir le panier">
+    🛒
+    <span class="badge" style="display: none;">0</span>
+  </button>
+
+  <!-- ==========================================================================
+       MOBILE NAVIGATION DRAWER
+       ========================================================================== -->
+  <div class="mobile-nav-backdrop" id="mobile-nav-backdrop" aria-hidden="true"></div>
+  <div class="mobile-nav-drawer" id="mobile-nav-drawer" role="dialog" aria-modal="true" aria-labelledby="mobile-nav-title">
+    <div class="mobile-nav-header">
+      <span class="brand-name" id="mobile-nav-title">Lorraine<span>Pizza</span></span>
+      <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Fermer le menu">&times;</button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a href="#home" class="mobile-nav-link">Accueil</a></li>
+      <li><a href="#special" class="mobile-nav-link">La Spéciale</a></li>
+      <li><a href="#menu" class="mobile-nav-link">Le Menu</a></li>
+      <li><a href="#histoire" class="mobile-nav-link">Notre Histoire</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Nous Trouver</a></li>
+    </ul>
+    <div class="mobile-nav-footer">
+      <a href="tel:+33387618618" class="btn btn-primary" style="width: 100%; justify-content: center;">📞 Appeler (03 87 618 618)</a>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
